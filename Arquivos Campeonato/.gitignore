@@ -1,0 +1,5 @@
+*.exe
+*.o
+bin/
+obj/
+campeonato_cs2

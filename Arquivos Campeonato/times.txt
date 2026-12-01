@@ -1,0 +1,32 @@
+1;MOUZ;MOUZ;Europa
+2;Team Vitality;VIT;Franca/Europa
+3;FURIA Esports;FURIA;Brasil
+4;Aurora Gaming;AUR;Turquia/Europa
+5;Team Spirit;TS;Russia/Europa
+6;BB Team;BB;Russia
+7;Team Falcons;FLC;Europa
+8;Legacy;LGC;Brasil
+9;FUT Esports;FUT;Turquia/Europa
+10;Nemiga Gaming;NEM;Belarus
+11;G2 Esports;G2;Europa
+12;The One (1win);1WIN;Russia
+13;Natus Vincere;NAVI;Ucrania/Europa
+14;Astralis;AST;Dinamarca
+15;The MongolZ;MGLZ;Mongolia
+16;MIBR;MIBR;Brasil
+17;Ninjas in Pyjamas;NIP;Suecia/Europa
+18;PVISION;PV;Russia/CEI
+19;HEROIC;HERO;Suecia/Europa
+20;FaZe Clan;FAZE;Europa
+21;Team Liquid;TL;America do Norte
+22;Eternal Fire;EF;Turquia/Europa
+23;100 Thieves;100T;Europa
+24;9z Team;9Z;Argentina
+25;M80;M80;Estados Unidos
+26;DENDELE CS;DND;Brasil
+27;Imperial Esports;IMP;Brasil
+28;Wildcard;WC;Estados Unidos
+29;GOSH (BC.Game);GOSH;Asia/Internacional
+30;FlyQuest;FLY;Australia/Oceania
+31;Chinggis Warriors;CW;Mongolia
+32;Lynn Vision Gaming;LVG;China
