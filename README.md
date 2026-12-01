@@ -1,8 +1,8 @@
 # Campeonato CS2
 
 ## Integrantes
-- [Nome 1]
-- [Nome 2]
+- Henrique Gutknecht Michek
+- Leonardo de Souza Bittencourt
 
 ## Descrição do sistema
 Sistema em linguagem C para gerenciamento de times e elencos do campeonato **Campeonato CS2**, baseado nos 32 times e 160 jogadores titulares do PGL Major Singapore 2026. O programa funciona no terminal por meio de um menu interativo, carrega os dados automaticamente a partir de arquivos de texto ao iniciar, permite visualizar os times, substituir equipes, cadastrar, listar, editar e excluir jogadores, calcular a média de idade de um elenco e salvar todas as alterações em disco.
