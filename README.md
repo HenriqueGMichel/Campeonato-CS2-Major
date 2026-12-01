@@ -1,1 +1,0 @@
-# Campeonato-CS2-Major
